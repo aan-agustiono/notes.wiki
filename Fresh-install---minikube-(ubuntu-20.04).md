@@ -1,4 +1,5 @@
-<h4>MINIKUBE</h4>
+
+
 <u><a href="https://phoenixnap.com/kb/install-minikube-on-ubuntu">minikube instalation</a></u><br>
 <u><a href="https://github.com/kubernetes/minikube/issues/8689">minikube running</a></u>
 <pre>
