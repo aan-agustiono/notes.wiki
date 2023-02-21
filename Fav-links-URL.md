@@ -11,4 +11,6 @@ https://tinyfilemanager.github.io/ - TinyFileManager is web based PHP file manag
 Files is a single-file PHP app that can be dropped into any folder on server, instantly creating a gallery of files and folders
 <li><a href="https://github.com/bugy/script-server">script-server</a></li>
 As an administrator, you add your existing scripts into Script server and other users would be able to execute them via a web interface. The UI is very straightforward and can be used by non-tech people.
-<li><a href="">x</a></li>
+<li><a href="https://github.com/orhanerday/open-ai">OpenAI GPT-3 Api Client in PHP</a></li>
+Fully open-source and secure community-maintained, PHP SDK for accessing the OpenAI GPT-3 API.
+
