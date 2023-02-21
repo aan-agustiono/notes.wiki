@@ -1,4 +1,8 @@
 <ul>
+<li><a href="https://github.com/coder/code-server">code-server</a></li>
+Run [VS Code](https://github.com/Microsoft/vscode) on any machine anywhere and access it in the browser.
+<li><a href="https://github.com/VSCodium/vscodium">vscodium</a></li>
+Free/Libre Open Source Software Binaries of VS Code
 <li><a href="https://github.com/alyssaxuu/flowy">flowy</a></li>
 "Flowy makes creating WebApps with flowchart functionality an incredibly simple task. Build automation software, mind mapping tools, or simple programming platforms in minutes by implementing the library into your project."
 <li><a href="https://larsjung.de/pagemap/">pagemap</a></li>
