@@ -7,8 +7,8 @@ Mini map for web pages
 faasd
 <li><a href="https://github.com/prasathmani/tinyfilemanager">tinyfilemanager</a></li>
 https://tinyfilemanager.github.io/ - TinyFileManager is web based PHP file manager and it is a simple, fast and small size in single-file PHP file that can be dropped into any folder on your server, multi-language ready web application for storing, uploading, editing and managing files and folders online via web browser.
-<li><a href="">x</a></li>
-
-<li><a href="">x</a></li>
-
+<li><a href="https://github.com/mjau-mjau/files.photo.gallery">files.photo.gallery</a></li>
+Files is a single-file PHP app that can be dropped into any folder on server, instantly creating a gallery of files and folders
+<li><a href="https://github.com/bugy/script-server">script-server</a></li>
+As an administrator, you add your existing scripts into Script server and other users would be able to execute them via a web interface. The UI is very straightforward and can be used by non-tech people.
 <li><a href="">x</a></li>
