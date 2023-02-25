@@ -17,4 +17,10 @@ Files is a single-file PHP app that can be dropped into any folder on server, in
 As an administrator, you add your existing scripts into Script server and other users would be able to execute them via a web interface. The UI is very straightforward and can be used by non-tech people.
 <li><a href="https://github.com/orhanerday/open-ai">OpenAI GPT-3 Api Client in PHP</a></li>
 Fully open-source and secure community-maintained, PHP SDK for accessing the OpenAI GPT-3 API.
-
+<li><a href="https://itabcode.net/">itabcode.net</a></li>
+Forum IT
+<li><a href="https://github.com/stamparm/DSSS">DSSS</a></li>
+Damn Small SQLi Scanner (DSSS) is a fully functional [SQL injection](https://en.wikipedia.org/wiki/SQL_injection) vulnerability scanner (supporting GET and POST parameters) written in under 100 lines of code.
+<li><a href=""></a></li>
+<li><a href=""></a></li>
+<li><a href=""></a></li>
