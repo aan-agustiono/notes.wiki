@@ -8,4 +8,5 @@
 <li><a href="https://github.com/openfaas/faasd/issues/174">Make dns nameserver configurable</a></li>
 <li><a href="https://willschenk.com/articles/2020/server_templating_with_terraform/">server_templating_with_terraform</a></li>
 <li><a href="https://willschenk.com/articles/2021/installing_faasd/">installing_faasd-2021</a></li>
+<li><a href="https://www.freecodecamp.org/news/learn-kubernetes-in-under-3-hours-a-detailed-guide-to-orchestrating-containers-114ff420e882/">learn-kubernetes-in-under-3-hours</a></li>
 </ul>
