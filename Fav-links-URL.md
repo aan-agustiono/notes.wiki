@@ -23,5 +23,6 @@ Forum IT
 Damn Small SQLi Scanner (DSSS) is a fully functional [SQL injection](https://en.wikipedia.org/wiki/SQL_injection) vulnerability scanner (supporting GET and POST parameters) written in under 100 lines of code.
 <li><a href="https://cheatsheets.shecodes.io/">cheatsheets.shecodes.io</a></li>
 Hundreds of coding snippets and shortcuts for front-end developers carefully curated by SheCodes
-<li><a href=""></a></li>
+<li><a href="https://code-boxx.com/simple-rest-api-php/">simple-rest-api-php</a></li>
+The term “REST API” probably sounds intimidating to some beginners, but in actual fact, it is something really simple.
 <li><a href=""></a></li>
