@@ -25,4 +25,12 @@ Damn Small SQLi Scanner (DSSS) is a fully functional [SQL injection](https://en.
 Hundreds of coding snippets and shortcuts for front-end developers carefully curated by SheCodes
 <li><a href="https://code-boxx.com/simple-rest-api-php/">simple-rest-api-php</a></li>
 The term “REST API” probably sounds intimidating to some beginners, but in actual fact, it is something really simple.
+<li><a href="https://www.howtoforge.com/how-to-run-python-scripts-with-apache-and-mod-wsgi-on-ubuntu-22-04/">how-to-run-python-scripts-with-apache-and-mod-wsgi-on-ubuntu-22-04</a></li>
+The Apache module mod_wsgi provides an interface for hosting Python-based web applications. 
+<li><a href="https://www.rosehosting.com/blog/how-to-install-flask-on-ubuntu-22-04-with-apache-and-wsgi/">flask-on-ubuntu-22-04-with-apache-and-wsg</a></li>
+In this tutorial, we are going to show you how to install the Flask application on Ubuntu 22.04 with [Apache Web server](https://www.rosehosting.com/apache-hosting/) and mod WSGI.
 <li><a href=""></a></li>
+<li><a href=""></a></li>
+<li><a href=""></a></li>
+
+
