@@ -29,7 +29,8 @@ The term “REST API” probably sounds intimidating to some beginners, but in a
 The Apache module mod_wsgi provides an interface for hosting Python-based web applications. 
 <li><a href="https://www.rosehosting.com/blog/how-to-install-flask-on-ubuntu-22-04-with-apache-and-wsgi/">flask-on-ubuntu-22-04-with-apache-and-wsg</a></li>
 In this tutorial, we are going to show you how to install the Flask application on Ubuntu 22.04 with [Apache Web server](https://www.rosehosting.com/apache-hosting/) and mod WSGI.
-<li><a href=""></a></li>
+<li><a href="https://lms.onnocenter.or.id/wiki/index.php/Mempercepat_Koneksi_Internet_di_Ubuntu_dan_Turunannya">Ethernet setting linux</a></li>
+Mempercepat Koneksi Internet di Ubuntu dan Turunannya
 <li><a href=""></a></li>
 <li><a href=""></a></li>
 
