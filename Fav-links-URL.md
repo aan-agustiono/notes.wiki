@@ -31,7 +31,8 @@ The Apache module mod_wsgi provides an interface for hosting Python-based web ap
 In this tutorial, we are going to show you how to install the Flask application on Ubuntu 22.04 with [Apache Web server](https://www.rosehosting.com/apache-hosting/) and mod WSGI.
 <li><a href="https://lms.onnocenter.or.id/wiki/index.php/Mempercepat_Koneksi_Internet_di_Ubuntu_dan_Turunannya">Ethernet setting linux</a></li>
 Mempercepat Koneksi Internet di Ubuntu dan Turunannya
-<li><a href=""></a></li>
+<li><a href="https://endoflife.date/">endoflife.date</a></li>
+End-of-life (EOL) and support information is [often hard to track, or very badly presented]. endoflife.date documents EOL dates and support lifecycles for various products.
 <li><a href=""></a></li>
 
 
